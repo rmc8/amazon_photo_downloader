@@ -1,0 +1,19 @@
+[project]
+name = "amazon-photo-downloader"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "amazon-photos[extras]>=0.0.97",
+    "fire>=0.7.1",
+    "pandas>=2.3.3",
+    "pyarrow>=22.0.0",
+    "python-dotenv>=1.2.1",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.14.10"]
+
+[tool.ruff]
+lint.select = ["E", "F", "I"]
